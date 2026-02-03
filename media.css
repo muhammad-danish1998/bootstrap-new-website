@@ -1,0 +1,22 @@
+@media only screen and (max-width: 600px) {
+  .btnOuter {
+    position: fixed;
+    bottom: 0px;
+    left: 0;
+    width: 100%;
+    justify-content: center;
+    
+  }
+  .left_side_content h1 {
+    font-size: 30px;
+  }
+  .bookBtn,
+  .downBtn {
+    width: 100%;
+    margin: 4px;
+  }
+  .btnOuter {
+    background-color: white;
+    padding: 10px 0px;
+  }
+}

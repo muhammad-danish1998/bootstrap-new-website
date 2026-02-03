@@ -1,0 +1,70 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+html,
+body {
+  font-family: "Inter", sans-serif;
+}
+.btnOuter {
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  gap: 6px;
+}
+.chat_btn {
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 16px;
+  color: #27ae60;
+}
+
+.call_btn {
+  padding: 10px 18px;
+  border-radius: 8px;
+  font-size: 16px;
+  background: linear-gradient(to right, #0acefe, #2699fb);
+}
+.small_heading {
+  color: #2699fb;
+}
+.left_side_content h1 {
+  font-size: 52px;
+  font-weight: bold;
+  line-height: 68px;
+}
+.left_side_content p {
+  font-size: 22px;
+  font-weight: 400;
+  color: #0a2134;
+}
+.hero_list {
+  list-style: none;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 33px;
+  color: #0a2134;
+}
+.hero_list li {
+  padding: 10px 0px !important;
+}
+.hero_list .fa-circle-check {
+  color: #2699fb;
+}
+
+.bookBtn {
+  padding: 16px 48px;
+  font-size: 18px;
+  background: linear-gradient(to right, #0acefe, #2699fb);
+  border-radius: 8px;
+  font-weight: bold;
+  color: white;
+}
+.downBtn {
+  padding: 16px 48px;
+  font-size: 18px;
+  border-radius: 8px;
+  border: 1px solid gray;
+  font-weight: bold;
+  color: #0a2134;
+}
+.small_heading {
+  background: url(./images/line.png) no-repeat bottom;
+}
